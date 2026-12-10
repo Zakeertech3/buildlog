@@ -16,5 +16,14 @@
     "stack": ["Python", "Qdrant", "BM25 + dense hybrid search", "Jina reranker", "tree-sitter", "Slack Bolt"],
     "year": "",
     "demo": ""
+  },
+  {
+    "name": "",
+    "title": "Steel surface defect inspector that detects and localizes six industrial defect types",
+    "url": "https://steel-defect-detection-cv.vercel.app",
+    "highlight": "fine-tuned RF-DETR at 68.43% mAP@50 and 26.2 FPS on T4, guarded by an OpenCV + CLIP filter against non-steel uploads",
+    "stack": ["RF-DETR", "Modal", "FastAPI", "OpenCV + CLIP", "React", "Hugging Face"],
+    "year": "",
+    "demo": ""
   }
 ]
